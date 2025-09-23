@@ -216,30 +216,6 @@ This document lists all your Spotify playlists to help with organization and cat
 | ITALODISCO | 20 | [Link](https://open.spotify.com/playlist/3zg5QxJY2AahCCdP1HXhxo) | Genre | Electronic |
 | ParaGuaio | 283 | [Link](https://open.spotify.com/playlist/3NND5x8sDLHLXNphoCZCD9) | TBD | |
 | discover-nov-1 | 30 | [Link](https://open.spotify.com/playlist/1QZe6LrlaAI1f3xnPyF572) | TBD | |
-
----
-
-## Analysis of New Playlist Ideas
-
-Based on the "Future Playlist Entries" in `reorganization_notes.md`, here is an analysis of how they map to your existing playlists. This can help identify which playlists can serve as a foundation for your new, more specific categories.
-
-### 1. For "Hazy Daze & Mellow Grooves"
-*   **Vibe:** Laid-back, smooth, bluesy, psychedelic, chill.
-*   **Similar Existing Playlists:** This concept seems to overlap significantly with several of your existing mood playlists. You could consider using these as a starting point or merging them into this new idea.
-    *   `Smooth/Sensual Rock`
-    *   `MiDistendo`
-    *   `SensazioneDiPace`
-    *   `SmoothSensualChillRelax`
-    *   `MalionconiaButChill`
-    *   `FunkyChillAllaKing`
-
-### 2. For "Summer Surf & Dream Pop"
-*   **Vibe:** Dreamy, melancholic, surf-inspired, nostalgic, echoing guitars.
-*   **Similar Existing Playlists:** This is a strong theme that connects a few of your current playlists.
-    *   `Dreamy Shoegaze`: This is a very close match.
-    *   `DreamPoPDance`: Shares the "dream pop" element.
-    *   `DreamyGauzeCosnfusoEmotional`: Captures the "dreamy" and "emotional" aspects.
-    *   `Jangle Pop`: Has the "jangly guitar" feel mentioned in the notes.
 ---
 ## General Analysis & Reorganization Suggestions
 
