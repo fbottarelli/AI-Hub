@@ -1,0 +1,369 @@
+# Alt Rock Playlist Analysis Report
+
+## Overview
+- Total tracks: 382
+- Total artists: 304
+
+## Top Artists by Track Count
+- **Modest Mouse**: 9 tracks (avg popularity: 42.1)
+- **Lewis Del Mar**: 7 tracks (avg popularity: 13.9)
+- **Peter Bjorn and John**: 6 tracks (avg popularity: 17.8)
+- **Two Door Cinema Club**: 5 tracks (avg popularity: 0.6)
+- **Born Ruffians**: 4 tracks (avg popularity: 0.0)
+- **Foster The People**: 3 tracks (avg popularity: 54.7)
+- **The Rapture**: 3 tracks (avg popularity: 0.0)
+- **Jamie T**: 3 tracks (avg popularity: 27.7)
+- **The Kooks**: 3 tracks (avg popularity: 22.0)
+- **Kasabian**: 3 tracks (avg popularity: 33.7)
+- **Cage The Elephant**: 3 tracks (avg popularity: 12.7)
+- **The Smashing Pumpkins**: 3 tracks (avg popularity: 41.0)
+- **King Gizzard & The Lizard Wizard**: 3 tracks (avg popularity: 7.3)
+- **The Shins**: 3 tracks (avg popularity: 41.0)
+- **BRONCHO**: 2 tracks (avg popularity: 0.0)
+- **Vampire Weekend**: 2 tracks (avg popularity: 22.0)
+- **alt-J**: 2 tracks (avg popularity: 0.0)
+- **Klaxons**: 2 tracks (avg popularity: 30.5)
+- **FIL BO RIVA**: 2 tracks (avg popularity: 2.5)
+- **TV On The Radio**: 2 tracks (avg popularity: 0.0)
+
+## Categorization Suggestions
+
+### Lo-Fi / Slacker Rock
+*Raw, unfiltered, apathetic; low production quality
+
+- **Pavement** (1 tracks)
+  - Reason: Artist matches Lo-Fi / Slacker Rock characteristics
+  - Sample tracks: Harness Your Hopes - (B-side)
+
+- **Mac DeMarco** (1 tracks)
+  - Reason: Artist matches Lo-Fi / Slacker Rock characteristics
+  - Sample tracks: Freaking Out the Neighborhood
+
+### Jangle Pop
+*Bright, chiming, melodic guitars; upbeat with a 60s-inspired feel
+
+- **Belle and Sebastian** (1 tracks)
+  - Reason: Artist matches Jangle Pop characteristics
+  - Sample tracks: Your Cover's Blown
+
+### Shoegaze
+*Dense, swirling guitars with effects; atmospheric wall of sound
+
+- **Moses Gunn Collective** (1 tracks)
+  - Reason: Track name suggests Shoegaze characteristics: Hole in the Wall
+  - Sample tracks: Hole in the Wall
+
+### Post-Punk Revival
+*High-energy, jagged rhythms, dark aesthetics, spiky guitars
+
+- **Arctic Monkeys** (1 tracks)
+  - Reason: Artist matches Post-Punk Revival characteristics
+  - Sample tracks: Dancing Shoes
+
+- **Surprise Chef** (1 tracks)
+  - Reason: Track name suggests Post-Punk characteristics: Spiky Boi
+  - Sample tracks: Spiky Boi
+
+- **The Strokes** (1 tracks)
+  - Reason: Artist matches Post-Punk Revival characteristics
+  - Sample tracks: Machu Picchu
+
+## Artists Needing Manual Review
+
+- **!!!** (2 tracks): Even When The Water's Cold, Lucy Mongoosey
+- **2oo7** (1 tracks): i go we go
+- **8BIT WIZRD** (1 tracks): Backed Down
+- **ARTHUR** (1 tracks): Woof Woof
+- **Aaron Taos** (1 tracks): Control
+- **Absynthe Minded** (1 tracks): My Heroics, Part One
+- **Aldous Harding** (2 tracks): The Barrel, Lawn
+- **Alice Phoebe Lou** (1 tracks): Witches
+- **Allah-Las** (1 tracks): Ferus Gallery
+- **Andrew Bird** (1 tracks): Roma Fade
+- **Anika** (1 tracks): In the City
+- **Animal Collective** (1 tracks): Man Of Oil
+- **Another Sunny Day** (1 tracks): You Should All Be Murdered
+- **Arcade Fire** (1 tracks): Neighborhood #2 (Laika)
+- **Ariel Pink** (1 tracks): Nonsequitur Segues
+- **Arthur Russell** (2 tracks): I Kissed The Girl From Outer Space, Your Motion Says
+- **Au Pairs** (1 tracks): Headache for Michelle
+- **Automatic** (2 tracks): Mind Your Own Business, Calling It
+- **Avril Lavigne** (1 tracks): Losing Grip
+- **BODEGA** (1 tracks): Name Escape
+- **BRONCHO** (2 tracks): All Choked Up, Sandman
+- **Babe Rainbow** (2 tracks): Monky Disco, Zeitgeist
+- **Baxter Dury** (2 tracks): Miami, Palm Trees
+- **Bear Hands** (1 tracks): Giants
+- **Beirut** (2 tracks): Gallipoli, Elephant Gun
+- **Billy Lemos** (1 tracks): Different World
+- **Billy Raffoul** (1 tracks): Driver
+- **Blue Material** (1 tracks): Statue in the Dark
+- **Born Ruffians** (4 tracks): Hedonistic Me, In A Mirror, What To Say
+- **Boxed In** (1 tracks): Foot of the Hill
+- **Boy Azooga** (1 tracks): Breakfast Epiphany
+- **Broken Bells** (1 tracks): Good Luck
+- **Buffalo Daughter** (1 tracks): Socks, Drugs And Rock ‘N’ Roll - 2022 Remastered
+- **Buntspecht** (1 tracks): Unter den Masken
+- **CAKE** (1 tracks): Thrills
+- **CAN** (1 tracks): Vitamin C
+- **CANNIBALE** (1 tracks): Acceleration
+- **Caetano Veloso** (1 tracks): Nine Out Of Ten
+- **Cage The Elephant** (3 tracks): Halo, Shake Me Down, Good Time
+- **Caleb Landry Jones** (1 tracks): All I Am in You / The Big Worm
+- **Car Seat Headrest** (2 tracks): Drunk Drivers/Killer Whales, Can't Cool Me Down
+- **Cassia** (1 tracks): Do Right
+- **Catfish and the Bottlemen** (1 tracks): Twice
+- **Cayucas** (1 tracks): High School Lover
+- **Chastity Belt** (1 tracks): Seattle Party
+- **Cherry Glazerr** (1 tracks): Had Ten Dollaz
+- **Cid Rim** (1 tracks): Behind The Sun
+- **Clap Your Hands Say Yeah** (1 tracks): Let the Cool Goddess Rust Away
+- **Clark** (1 tracks): Ted - Bibio Remix
+- **Cloud Nothings** (1 tracks): Enter Entirely
+- **Coconut Records** (1 tracks): It's Not You It's Me
+- **Cool Sounds** (1 tracks): Part Time Punk
+- **Crazy P** (1 tracks): Something More
+- **DOPE LEMON** (1 tracks): Marinade
+- **Damon Albarn** (1 tracks): Heavenly Peach Banquet
+- **Daniele Luppi** (1 tracks): Pretty Prizes
+- **Day Wave** (1 tracks): Potions
+- **De Lux** (1 tracks): 875 Dollars
+- **Death From Above 1979** (1 tracks): Freeze Me
+- **Department Of Eagles** (1 tracks): Phantom Other
+- **Derek Simpson** (1 tracks): Nothing
+- **Destroyer** (1 tracks): Painter in Your Pocket
+- **Disq** (1 tracks): Cujo Kiddies
+- **Donzii** (1 tracks): Mines
+- **Dorsal Fins** (1 tracks): Roll Back The Years
+- **Dr. Dog** (1 tracks): Where'd All the Time Go?
+- **Drug Store Romeos** (1 tracks): Vibrate
+- **Drugdealer** (1 tracks): Madison
+- **Dry Bread** (1 tracks): Yamar
+- **Dylan Brady** (1 tracks): Of Course I Still Love You
+- **ESG** (2 tracks): Step Off, My Love for You
+- **El Michels Affair** (1 tracks): Tearz
+- **Eleven Pond** (1 tracks): Portugal
+- **Eliot Sumner** (1 tracks): Halfway To Hell
+- **Elliott Smith** (1 tracks): Roman Candle
+- **Enter Shikari** (1 tracks): Arguing With Thermometers
+- **Etran de L'AÏr** (1 tracks): Toubouk Ine Chihoussay
+- **FIL BO RIVA** (2 tracks): Time is Your Gun, Time is Your Gun
+- **FRogers** (1 tracks): Reverser
+- **Fever the Ghost** (1 tracks): Source
+- **Fishmans** (1 tracks): BABY BLUE
+- **Flo & Eddie** (1 tracks): Keep It Warm
+- **Foals** (1 tracks): My Number
+- **Folly Group** (1 tracks): Fashionista
+- **Fontaines D.C.** (1 tracks): A Lucid Dream
+- **Foster The People** (3 tracks): Under The Moon, Pumped Up Kicks, Warrant
+- **Foxwarren** (1 tracks): Everything Apart
+- **Frankie and the Witch Fingers** (1 tracks): Thinking About You
+- **Free Kitten** (1 tracks): Never Gonna Sleep
+- **Fujiya & Miyagi** (1 tracks): UH
+- **GROUPLOVE** (1 tracks): Tongue Tied
+- **Gengahr** (1 tracks): Before Sunrise
+- **Glass Animals** (1 tracks): Poplar St
+- **Gomina** (1 tracks): Stupid
+- **Gorillaz** (2 tracks): Feel Good Inc., Dirty Harry (feat. Bootie Brown)
+- **Grand Blanc** (1 tracks): Belleville
+- **Grapetooth** (1 tracks): Death
+- **Grizzly Bear** (1 tracks): Two Weeks
+- **Habibi** (1 tracks): I Got the Moves
+- **Harry Nilsson** (1 tracks): Gotta Get Up
+- **Hector Gachan** (1 tracks): Really Something
+- **Her's** (1 tracks): What Once Was
+- **Hole** (1 tracks): Celebrity Skin
+- **Holy Fuck** (1 tracks): Deleters
+- **Holy Hive** (1 tracks): Broom
+- **Hotel Eden** (1 tracks): Nimble Girl
+- **I DONT KNOW HOW BUT THEY FOUND ME** (1 tracks): Do It All The Time
+- **IDLES** (1 tracks): Grounds
+- **Inner Wave** (1 tracks): Rose
+- **JAWNY** (2 tracks): Trigger Of Love, For Abby
+- **Jaakko Eino Kalevi** (1 tracks): Macho
+- **Jack Stauber** (1 tracks): Buttercup
+- **Jacques Palminger** (1 tracks): Wann strahlst Du?
+- **James Supercave** (1 tracks): Chairman Gou
+- **Jamie T** (3 tracks): Trouble, Sticks 'N' Stones, Earth, Wind & Fire
+- **Jeff Rosenstock** (1 tracks): Nausea
+- **Jonathan Richman** (1 tracks): Tandem Jump
+- **Jonny Pierce** (1 tracks): Home
+- **José González** (1 tracks): Remain - Mixed
+- **Joy Division** (1 tracks): Disorder - 2007 Remaster
+- **Joywave** (1 tracks): It's A Trip!
+- **Jurassic 5** (1 tracks): Canto De Ossanha
+- **K.Flay** (1 tracks): Giver
+- **Kasabian** (3 tracks): I Hear Voices, Club Foot, Switchblade Smiles
+- **Khruangbin** (1 tracks): Time (You and I)
+- **King Gizzard & The Lizard Wizard** (3 tracks): Honey, If Not Now, Then When?, Iron Lung
+- **Kishi Bashi** (1 tracks): This Must Be the Place (Naive Melody) [by Talking Heads]
+- **Klangstof** (1 tracks): Seasons
+- **Klaus Johann Grobe** (1 tracks): Ja!
+- **Klaxons** (2 tracks): It's Not Over Yet, Golden Skans
+- **Kryzys** (1 tracks): Mam Dosc
+- **LA Priest** (1 tracks): Occasion
+- **LCD Soundsystem** (1 tracks): Dance Yrself Clean
+- **LEISURE** (1 tracks): Got It Bad
+- **La Femme** (1 tracks): Où va le monde
+- **Lewis Del Mar** (7 tracks): H.D.L., TV, Fever (CH. I)
+- **Lzr** (1 tracks): Happily Depressed
+- **MEULE** (1 tracks): Getaway
+- **MGMT** (1 tracks): When You Die
+- **Madness** (1 tracks): Night Boat To Cairo - 2009 - Remaster
+- **Marbert Rocel** (1 tracks): Always on My Mind
+- **Marcoca** (1 tracks): Losing Track
+- **Marlin's Dreaming** (1 tracks): Cheeky Kids
+- **Martin Rev** (1 tracks): Secret Teardrops
+- **Matchbox Twenty** (1 tracks): How Far We've Come
+- **Matt Corby** (1 tracks): Made of Stone
+- **Melody's Echo Chamber** (1 tracks): Shirim
+- **Metronomy** (1 tracks): Corinne
+- **Micachu & The Shapes** (1 tracks): Golden Phone
+- **Michael Nau** (1 tracks): Love Survive
+- **Miike Snow** (1 tracks): Song For No One
+- **Milky Chance** (1 tracks): Troubled Man
+- **Mocky** (1 tracks): Birds of a Feather
+- **Moderator** (1 tracks): My Witch
+- **Modest Mouse** (9 tracks): Float On, Night On the Sun, Lampshades on Fire
+- **Molchat Doma** (2 tracks): Судно (Борис Рижий), Люди Надоели
+- **MorMor** (1 tracks): Heaven's Only Wishful
+- **Morphine** (2 tracks): Bo's Veranda, Claire
+- **Mount Kimbie** (1 tracks): Blue Train Lines
+- **Mumbo Jumbo** (1 tracks): Wind It Up
+- **Muse** (2 tracks): New Born, Feeling Good
+- **NOT THE TWOS** (1 tracks): HAHA
+- **Nicolas Michaux** (1 tracks): Parrot
+- **Night Beats** (1 tracks): Right / Wrong
+- **Nilüfer Yanya** (2 tracks): The Florist, Keep on Calling
+- **Nite Jewel** (1 tracks): What Did He Say
+- **No Hot Ashes** (1 tracks): Skank
+- **Noir Désir** (1 tracks): Le vent nous portera
+- **Nothing But Thieves** (1 tracks): Amsterdam
+- **Nowaves** (1 tracks): Narcotic Boy
+- **Odezenne** (1 tracks): Bleu fuchsia
+- **Ohtis** (1 tracks): Schatze
+- **Omni** (1 tracks): Wire
+- **Oum Shatt** (1 tracks): Power to the Women of the Morning Shift
+- **Owiny Sigoma Band** (1 tracks): Changamooka
+- **Pale Seas** (1 tracks): Someday
+- **Papooz** (1 tracks): Ann Wants to Dance
+- **Passion Pit** (1 tracks): Sleepyhead
+- **Peach Pit** (1 tracks): Alrighty Aphrodite
+- **Peter Bjorn and John** (6 tracks): Young Folks, Dig a Little Deeper, Second Chance
+- **Peter Cat Recording Co.** (1 tracks): People Never Change
+- **Peter Ivers** (1 tracks): Miraculous Weekend
+- **PillowTalk** (1 tracks): We All Have Rhythm
+- **Pomo** (1 tracks): Walking (feat. Knox Fortune)
+- **Princess Chelsea** (1 tracks): The Cigarette Duet
+- **PÆRISH** (1 tracks): Undone
+- **Rainbow Kitten Surprise** (1 tracks): Cold Love
+- **Rambutan Jam Band** (1 tracks): Doing What They Taught Us
+- **Razorlight** (1 tracks): In The Morning
+- **Red Hot Chili Peppers** (1 tracks): Factory of Faith
+- **Rogér Fakhr** (1 tracks): Everything You Want
+- **Rolling Blackouts Coastal Fever** (2 tracks): French Press, French Press
+- **STRFKR** (1 tracks): Rawnald Gregory Erickson the Second
+- **SUUNS** (1 tracks): 2020
+- **Saint Motel** (2 tracks): Daydream / Wetdream / Nightmare, A Good Song Never Dies
+- **Samba De La Muerte** (1 tracks): Fast
+- **San Cisco** (1 tracks): Awkward - EP Version
+- **Satellite Jockey** (1 tracks): Paix sociale
+- **Saâda Bonaire** (1 tracks): Your Touch
+- **Sea Moya** (1 tracks): Purple Days
+- **Serj Tankian** (1 tracks): Ching Chime
+- **Shane T** (1 tracks): Wasting Time
+- **Sheena Ringo** (1 tracks): 迷彩
+- **Shinjuku Mad** (1 tracks): Resistor
+- **Shopping** (1 tracks): The Hype
+- **Show Me the Body** (1 tracks): Metallic Taste
+- **Sipper** (1 tracks): Dance In Room Song
+- **Sir Chloe** (1 tracks): Too Close
+- **Skating Polly** (1 tracks): Pretective Boy
+- **Snow Patrol** (1 tracks): Called Out In The Dark
+- **Soccer Mommy** (1 tracks): Indie Rokkers
+- **Solid Space** (1 tracks): Tenth Planet
+- **Some Sprouts** (1 tracks): Separate Waves
+- **Songhoy Blues** (1 tracks): Worry
+- **Sorry** (2 tracks): Cigarette Packet, Right Round The Clock
+- **Spike Fuck** (1 tracks): Body By Crystal
+- **Spinvis** (1 tracks): Stefan en Lisette
+- **Spooky Mansion** (1 tracks): Eyez
+- **Spoon** (1 tracks): Me and the Bean
+- **St. Panther** (1 tracks): Highway
+- **Steve Lacy** (1 tracks): Dark Red
+- **Sticky Fingers** (1 tracks): Clouds & Cream
+- **Stuck in the Sound** (2 tracks): Brother, Let's Go
+- **Sufjan Stevens** (2 tracks): We Are What You Say, Adlai Stevenson
+- **Summer Salt** (1 tracks): Manastra
+- **Sun Kil Moon** (1 tracks): Ben's My Friend
+- **Sundara Karma** (1 tracks): She Said
+- **Surf Curse** (1 tracks): Disco
+- **Surf Dads** (1 tracks): Up All Night
+- **Swim Mountain** (1 tracks): Yesterday
+- **TTRRUUCES** (1 tracks): Bad Kids
+- **TV Girl** (1 tracks): Cigarettes out the Window
+- **TV On The Radio** (2 tracks): Young Liars, Staring at the Sun
+- **Takako Minekawa** (1 tracks): Never/More
+- **Tame Impala** (1 tracks): The Less I Know The Better
+- **Tapes 'n Tapes** (1 tracks): The Saddest Of All Keys
+- **Teleman** (1 tracks): Submarine Life
+- **The Aquabats!** (1 tracks): Chemical Bomb
+- **The Avener** (1 tracks): Fade Out Lines - The Avener Rework
+- **The Buttertones** (2 tracks): Madame Supreme, Matador
+- **The Cowboys** (2 tracks): Song for the Girls, The Second Shortcoming of Christ
+- **The Cranberries** (1 tracks): Zombie
+- **The Criticals** (1 tracks): Absinthe - Original
+- **The Cure** (2 tracks): Inbetween Days, The Lovecats
+- **The Districts** (1 tracks): Young Blood
+- **The Dodos** (1 tracks): Trades and Tariffs
+- **The Electric Peanut Butter Company** (1 tracks): Flexi Funk
+- **The Feelies** (1 tracks): The Boy With The Perpetual Nervousness
+- **The Garden** (1 tracks): Thy Mission
+- **The I.L.Y's** (1 tracks): Wash My Hands Shorty
+- **The Jeremy Spencer Band** (1 tracks): Travellin'
+- **The Jungle Giants** (1 tracks): Quiet Ferocity
+- **The Kooks** (3 tracks): Bad Habit, Pull Me In, Ooh La
+- **The Murlocs** (1 tracks): Comfort Zone
+- **The Palms** (1 tracks): Levitate
+- **The Postal Service** (1 tracks): Brand New Colony - Remastered
+- **The Rapture** (3 tracks): Echoes, In The Grace Of Your Love, How Deep Is Your Love?
+- **The Shins** (3 tracks): Sleeping Lessons, One by One All Day, Caring Is Creepy
+- **The Smashing Pumpkins** (3 tracks): The Celestials, Rocket - 2011 Remaster, Bullet With Butterfly Wings - Remastered 2012
+- **The Stranglers** (1 tracks): Golden Brown
+- **The Submarines** (1 tracks): Fern Beard
+- **The Wombats** (1 tracks): Cheetah Tongue
+- **Tirzah** (1 tracks): Holding On
+- **Tito & Tarantula** (1 tracks): After Dark
+- **Tommy Newport** (2 tracks): Movie Screen, Movie Screen
+- **Trevor Hall** (1 tracks): My Beating Heart
+- **Tunng** (1 tracks): ABOP
+- **Twenty One Pilots** (1 tracks): Stressed Out
+- **Two Door Cinema Club** (5 tracks): Sun, What You Know, Something Good Can Work
+- **Unknown Mortal Orchestra** (1 tracks): So Good At Being in Trouble
+- **Unschooling** (1 tracks): NYE
+- **Vaguess** (1 tracks): When it's Gone
+- **Vampire Weekend** (2 tracks): A-Punk, How Long?
+- **Viagra Boys** (2 tracks): Worms, Slow Learner
+- **Violent Femmes** (1 tracks): Blister in the Sun - 2002 Remastered Version
+- **Vulfmon** (1 tracks): I Can’t Party
+- **Vulfpeck** (1 tracks): Dean Town
+- **Vundabar** (2 tracks): Holy Toledo, Darla
+- **Wallows** (1 tracks): Wish Me Luck
+- **Warmduscher** (1 tracks): Midnight Dipper
+- **We Have Band** (2 tracks): You Came Out, You Came Out
+- **Weekend Affair** (1 tracks): Duel, pt. 2
+- **White Lies** (1 tracks): Farewell To The Fairground
+- **White Magic** (1 tracks): Keeping The Wolves From The Door
+- **Winter Gloves** (1 tracks): Let Me Drive
+- **Wolf Parade** (1 tracks): You Are A Runner And I Am My Father's Son
+- **Wombo** (1 tracks): Snakey
+- **Woody and Jeremy** (1 tracks): Hollywood Witches
+- **XTC** (1 tracks): Day In Day Out - 2001 Digital Remaster
+- **Yellow Ostrich** (1 tracks): Hate Me Soon
+- **Yot Club** (1 tracks): japan
+- **alt-J** (2 tracks): Breezeblocks, U&ME
+- **chemical club** (1 tracks): double down
+- **cowboyy** (1 tracks): Gmaps
+- **jonatan leandoer96** (1 tracks): Porcelain
+- **mitsume** (1 tracks): あこがれ
+- **slenderbodies** (2 tracks): anemone, belong

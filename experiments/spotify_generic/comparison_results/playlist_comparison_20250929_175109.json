@@ -1,0 +1,1299 @@
+{
+  "comparison": {
+    "metadata": {
+      "comparison_date": "2025-09-29T15:51:09.334795Z",
+      "api_playlist_count": 0,
+      "markdown_playlist_count": 157
+    },
+    "new_playlists": [],
+    "removed_playlists": [
+      {
+        "name": "IDM",
+        "track_count": 14,
+        "spotify_url": "https://open.spotify.com/playlist/4zQPhm52pRh1GnsPbyf5Jx",
+        "playlist_id": "4zQPhm52pRh1GnsPbyf5Jx",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Funk",
+        "track_count": 1,
+        "spotify_url": "https://open.spotify.com/playlist/4ybwHKsLmeKBXcKRezOY1G",
+        "playlist_id": "4ybwHKsLmeKBXcKRezOY1G",
+        "type": "Genre",
+        "subtype": "Funk"
+      },
+      {
+        "name": "Disco/Dance",
+        "track_count": 14,
+        "spotify_url": "https://open.spotify.com/playlist/2onBqJKnRvbwL4V1TyMzmx",
+        "playlist_id": "2onBqJKnRvbwL4V1TyMzmx",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Punk-Pop Rock",
+        "track_count": 90,
+        "spotify_url": "https://open.spotify.com/playlist/3R5TxuwPi4a6k4SpXDTy6f",
+        "playlist_id": "3R5TxuwPi4a6k4SpXDTy6f",
+        "type": "Genre",
+        "subtype": "Rock, Pop"
+      },
+      {
+        "name": "Psychedelic Funk, Soul & Blues",
+        "track_count": 80,
+        "spotify_url": "https://open.spotify.com/playlist/7yLEb17wP05hSnhTxtYhKY",
+        "playlist_id": "7yLEb17wP05hSnhTxtYhKY",
+        "type": "Genre",
+        "subtype": "Psychedelic, Funk, Soul, Blues"
+      },
+      {
+        "name": "Ipnotizziamoci",
+        "track_count": 83,
+        "spotify_url": "https://open.spotify.com/playlist/48E633WDMg7npwGWVGybwX",
+        "playlist_id": "48E633WDMg7npwGWVGybwX",
+        "type": "Mood",
+        "subtype": "Hypnotic"
+      },
+      {
+        "name": "Hyper",
+        "track_count": 86,
+        "spotify_url": "https://open.spotify.com/playlist/4qswHJgUJXMsUMevg0gxWZ",
+        "playlist_id": "4qswHJgUJXMsUMevg0gxWZ",
+        "type": "Mood",
+        "subtype": "Energetic"
+      },
+      {
+        "name": "HardGroove",
+        "track_count": 13,
+        "spotify_url": "https://open.spotify.com/playlist/4kknwZhLwraYQrUdtxgAhj",
+        "playlist_id": "4kknwZhLwraYQrUdtxgAhj",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Psychedelic Rock & Stoner Grooves",
+        "track_count": 2,
+        "spotify_url": "https://open.spotify.com/playlist/0zBGMyHy0VwANydkvf51il",
+        "playlist_id": "0zBGMyHy0VwANydkvf51il",
+        "type": "Genre",
+        "subtype": "Psychedelic, Rock"
+      },
+      {
+        "name": "Old Rave",
+        "track_count": 15,
+        "spotify_url": "https://open.spotify.com/playlist/5FwfMdb91XHR0aJMW43vYP",
+        "playlist_id": "5FwfMdb91XHR0aJMW43vYP",
+        "type": "Mood",
+        "subtype": "Nostalgic"
+      },
+      {
+        "name": "Tribal Guarachero",
+        "track_count": 2,
+        "spotify_url": "https://open.spotify.com/playlist/1RpjA90wErTgpd89ao9adl",
+        "playlist_id": "1RpjA90wErTgpd89ao9adl",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "malinconicopostdark",
+        "track_count": 23,
+        "spotify_url": "https://open.spotify.com/playlist/7zP4aQ9jGIcCmgQuOdE1Ou",
+        "playlist_id": "7zP4aQ9jGIcCmgQuOdE1Ou",
+        "type": "Mood",
+        "subtype": "Melancholy, Dark"
+      },
+      {
+        "name": "Psytrance Crazy",
+        "track_count": 4,
+        "spotify_url": "https://open.spotify.com/playlist/1xeTUU6lIyC0hELTe4tGFy",
+        "playlist_id": "1xeTUU6lIyC0hELTe4tGFy",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "jazz",
+        "track_count": 60,
+        "spotify_url": "https://open.spotify.com/playlist/2nichCk716h37A76kZ2r0x",
+        "playlist_id": "2nichCk716h37A76kZ2r0x",
+        "type": "Genre",
+        "subtype": "Jazz"
+      },
+      {
+        "name": "Future Bass",
+        "track_count": 14,
+        "spotify_url": "https://open.spotify.com/playlist/36GHzjdZGZ3iQYTHwFQpYF",
+        "playlist_id": "36GHzjdZGZ3iQYTHwFQpYF",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Swing/elec/jazz",
+        "track_count": 11,
+        "spotify_url": "https://open.spotify.com/playlist/3G5ik1ppkPd8y8nJJ66D5h",
+        "playlist_id": "3G5ik1ppkPd8y8nJJ66D5h",
+        "type": "Genre",
+        "subtype": "Electronic, Jazz"
+      },
+      {
+        "name": "Techno/ghetto/Acido",
+        "track_count": 12,
+        "spotify_url": "https://open.spotify.com/playlist/3xsybCKXXlVe7XaFblZ2au",
+        "playlist_id": "3xsybCKXXlVe7XaFblZ2au",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Crescendo",
+        "track_count": 6,
+        "spotify_url": "https://open.spotify.com/playlist/4nTfpsbNorIN0SfizPV79y",
+        "playlist_id": "4nTfpsbNorIN0SfizPV79y",
+        "type": "Mood",
+        "subtype": "Energetic"
+      },
+      {
+        "name": "emo rap/trap",
+        "track_count": 10,
+        "spotify_url": "https://open.spotify.com/playlist/6mdcaSwnjwI953ZvZQFTiv",
+        "playlist_id": "6mdcaSwnjwI953ZvZQFTiv",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "penta_Karaoke",
+        "track_count": 16,
+        "spotify_url": "https://open.spotify.com/playlist/6TwPOTk5d9jZavjiUFUakP",
+        "playlist_id": "6TwPOTk5d9jZavjiUFUakP",
+        "type": "Mood",
+        "subtype": "Karaoke"
+      },
+      {
+        "name": "pop rap",
+        "track_count": 4,
+        "spotify_url": "https://open.spotify.com/playlist/4vEpZVUCfRiOZFcAmdLG7M",
+        "playlist_id": "4vEpZVUCfRiOZFcAmdLG7M",
+        "type": "Genre",
+        "subtype": "Hip-Hop, Pop"
+      },
+      {
+        "name": "CantiamoooInItalianoo",
+        "track_count": 171,
+        "spotify_url": "https://open.spotify.com/playlist/0vXJiZcGx8x5oQ0JwkKIEE",
+        "playlist_id": "0vXJiZcGx8x5oQ0JwkKIEE",
+        "type": "Mood",
+        "subtype": "Singalong"
+      },
+      {
+        "name": "Indie jazz, blue, tripHop",
+        "track_count": 1,
+        "spotify_url": "https://open.spotify.com/playlist/3fNP9AbFgWCG7R9SXd6Tpg",
+        "playlist_id": "3fNP9AbFgWCG7R9SXd6Tpg",
+        "type": "Genre",
+        "subtype": "Jazz, Blues, Trip-Hop"
+      },
+      {
+        "name": "penta_Dub",
+        "track_count": 9,
+        "spotify_url": "https://open.spotify.com/playlist/4QQZjgHGs8zeTNZO2a6vKS",
+        "playlist_id": "4QQZjgHGs8zeTNZO2a6vKS",
+        "type": "Genre",
+        "subtype": "Reggae"
+      },
+      {
+        "name": "Mellow/House",
+        "track_count": 27,
+        "spotify_url": "https://open.spotify.com/playlist/3JQMNPJxiwPUM6v6zogupK",
+        "playlist_id": "3JQMNPJxiwPUM6v6zogupK",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "funky80soul",
+        "track_count": 58,
+        "spotify_url": "https://open.spotify.com/playlist/0NzuGUPzxkSnccWuidK23s",
+        "playlist_id": "0NzuGUPzxkSnccWuidK23s",
+        "type": "Genre",
+        "subtype": "Funk, Soul"
+      },
+      {
+        "name": "penta_Techno/trance/psy/etc",
+        "track_count": 47,
+        "spotify_url": "https://open.spotify.com/playlist/5DWwBVMcHEcotXc4x4IFKz",
+        "playlist_id": "5DWwBVMcHEcotXc4x4IFKz",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "chiptune",
+        "track_count": 49,
+        "spotify_url": "https://open.spotify.com/playlist/21mkvUQPQwa8muZkrh8jOP",
+        "playlist_id": "21mkvUQPQwa8muZkrh8jOP",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Funky Rock",
+        "track_count": 54,
+        "spotify_url": "https://open.spotify.com/playlist/7DvAhx7Y5rgW7gcPQAh14o",
+        "playlist_id": "7DvAhx7Y5rgW7gcPQAh14o",
+        "type": "Genre",
+        "subtype": "Funk, Rock"
+      },
+      {
+        "name": "Post rock",
+        "track_count": 30,
+        "spotify_url": "https://open.spotify.com/playlist/4qrAgUtyLbIGKJfMFjXgO0",
+        "playlist_id": "4qrAgUtyLbIGKJfMFjXgO0",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "Party Chill",
+        "track_count": 101,
+        "spotify_url": "https://open.spotify.com/playlist/3jYLFWil2l6XpYHG3np6Q3",
+        "playlist_id": "3jYLFWil2l6XpYHG3np6Q3",
+        "type": "Mood",
+        "subtype": "Party, Chill"
+      },
+      {
+        "name": "BigBeat",
+        "track_count": 13,
+        "spotify_url": "https://open.spotify.com/playlist/576nhubOeNyJfeEdJ5hrFG",
+        "playlist_id": "576nhubOeNyJfeEdJ5hrFG",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "OST",
+        "track_count": 8,
+        "spotify_url": "https://open.spotify.com/playlist/51r4QnwVxtjTEk7bqI98GF",
+        "playlist_id": "51r4QnwVxtjTEk7bqI98GF",
+        "type": "Genre",
+        "subtype": "Soundtrack"
+      },
+      {
+        "name": "Tribal",
+        "track_count": 4,
+        "spotify_url": "https://open.spotify.com/playlist/5qCYhu7oFnfeRKo4XREZJQ",
+        "playlist_id": "5qCYhu7oFnfeRKo4XREZJQ",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "VoglioProvareQualcosaDiIntenso",
+        "track_count": 104,
+        "spotify_url": "https://open.spotify.com/playlist/4JU2KAlhP02ZmV2ISGq2Um",
+        "playlist_id": "4JU2KAlhP02ZmV2ISGq2Um",
+        "type": "Mood",
+        "subtype": "Intense"
+      },
+      {
+        "name": "Rock per agitare",
+        "track_count": 228,
+        "spotify_url": "https://open.spotify.com/playlist/3d7g2TZTJUsowvAFoOrtqP",
+        "playlist_id": "3d7g2TZTJUsowvAFoOrtqP",
+        "type": "Mood",
+        "subtype": "Energetic"
+      },
+      {
+        "name": "american trap",
+        "track_count": 161,
+        "spotify_url": "https://open.spotify.com/playlist/4QIz2fR1AaQVY3MSL7V0uh",
+        "playlist_id": "4QIz2fR1AaQVY3MSL7V0uh",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "american rap",
+        "track_count": 117,
+        "spotify_url": "https://open.spotify.com/playlist/2JRg7bjrNtSXHAuKwe6QI7",
+        "playlist_id": "2JRg7bjrNtSXHAuKwe6QI7",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "Post punk Inglese",
+        "track_count": 1,
+        "spotify_url": "https://open.spotify.com/playlist/48bxITqKsstzW2ZAPCFYhm",
+        "playlist_id": "48bxITqKsstzW2ZAPCFYhm",
+        "type": "Genre",
+        "subtype": "Post-Punk"
+      },
+      {
+        "name": "Synth-Dark",
+        "track_count": 43,
+        "spotify_url": "https://open.spotify.com/playlist/5b83wa8t90cNbK5EEz3Ccb",
+        "playlist_id": "5b83wa8t90cNbK5EEz3Ccb",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Progressive '70",
+        "track_count": 125,
+        "spotify_url": "https://open.spotify.com/playlist/3eGjATweuvQVoEIXxkpnKj",
+        "playlist_id": "3eGjATweuvQVoEIXxkpnKj",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "Alternative rock /Chill",
+        "track_count": 172,
+        "spotify_url": "https://open.spotify.com/playlist/30WJErFzhEy2WXoyNUV0k1",
+        "playlist_id": "30WJErFzhEy2WXoyNUV0k1",
+        "type": "Mood",
+        "subtype": "Chill"
+      },
+      {
+        "name": "Spensierato",
+        "track_count": 24,
+        "spotify_url": "https://open.spotify.com/playlist/4YMr4Fu5KWotEoTOO6Edtu",
+        "playlist_id": "4YMr4Fu5KWotEoTOO6Edtu",
+        "type": "Mood",
+        "subtype": "Carefree"
+      },
+      {
+        "name": "InizioMuoversi",
+        "track_count": 12,
+        "spotify_url": "https://open.spotify.com/playlist/4yMqPl62YUCbviyKmHrM5i",
+        "playlist_id": "4yMqPl62YUCbviyKmHrM5i",
+        "type": "Mood",
+        "subtype": "Energetic"
+      },
+      {
+        "name": "Electro Berlin",
+        "track_count": 35,
+        "spotify_url": "https://open.spotify.com/playlist/0ktAwgwHvaX95Z5vfm6kzX",
+        "playlist_id": "0ktAwgwHvaX95Z5vfm6kzX",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Indietronica",
+        "track_count": 54,
+        "spotify_url": "https://open.spotify.com/playlist/4ccUHemlu7m1jk1qwt4oQ9",
+        "playlist_id": "4ccUHemlu7m1jk1qwt4oQ9",
+        "type": "Genre",
+        "subtype": "Electronic, Indie"
+      },
+      {
+        "name": "MuoviamociButChill",
+        "track_count": 137,
+        "spotify_url": "https://open.spotify.com/playlist/51FbAElrWYRK1P6tOe4HdV",
+        "playlist_id": "51FbAElrWYRK1P6tOe4HdV",
+        "type": "Mood",
+        "subtype": "Energetic, Chill"
+      },
+      {
+        "name": "old-school american rap",
+        "track_count": 10,
+        "spotify_url": "https://open.spotify.com/playlist/74p9gJPotemmQiCxu1b3ud",
+        "playlist_id": "74p9gJPotemmQiCxu1b3ud",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "Guitar - Blues",
+        "track_count": 11,
+        "spotify_url": "https://open.spotify.com/playlist/0vB0JFpwXUmWTaZ2WEQkcg",
+        "playlist_id": "0vB0JFpwXUmWTaZ2WEQkcg",
+        "type": "Genre",
+        "subtype": "Blues"
+      },
+      {
+        "name": "elettronica",
+        "track_count": 15,
+        "spotify_url": "https://open.spotify.com/playlist/6nPXzlF96yky31qTtRB7Mo",
+        "playlist_id": "6nPXzlF96yky31qTtRB7Mo",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Neo Psychedelic Rock Pop",
+        "track_count": 4,
+        "spotify_url": "https://open.spotify.com/playlist/2Jq6IE96hnOMk1mreJBnp0",
+        "playlist_id": "2Jq6IE96hnOMk1mreJBnp0",
+        "type": "Genre",
+        "subtype": "Psychedelic, Rock, Pop"
+      },
+      {
+        "name": "chill games",
+        "track_count": 26,
+        "spotify_url": "https://open.spotify.com/playlist/4Ch32LR1Msj5YdzEZ5AWQd",
+        "playlist_id": "4Ch32LR1Msj5YdzEZ5AWQd",
+        "type": "Mood",
+        "subtype": "Chill"
+      },
+      {
+        "name": "penta_ChillRelax",
+        "track_count": 27,
+        "spotify_url": "https://open.spotify.com/playlist/7AyDinWI921tJ1XbeJnAJt",
+        "playlist_id": "7AyDinWI921tJ1XbeJnAJt",
+        "type": "Mood",
+        "subtype": "Chill, Relax"
+      },
+      {
+        "name": "italian trap",
+        "track_count": 64,
+        "spotify_url": "https://open.spotify.com/playlist/2MyPoEmH5syoRvmU0q9q3f",
+        "playlist_id": "2MyPoEmH5syoRvmU0q9q3f",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "Hyperpop",
+        "track_count": 128,
+        "spotify_url": "https://open.spotify.com/playlist/4aCAxBxKNd3yQCf253GQPy",
+        "playlist_id": "4aCAxBxKNd3yQCf253GQPy",
+        "type": "Genre",
+        "subtype": "Pop"
+      },
+      {
+        "name": "SouthAmerica, Spain Elec, Techno",
+        "track_count": 9,
+        "spotify_url": "https://open.spotify.com/playlist/2wzmoHqubY1TBruzdheBn0",
+        "playlist_id": "2wzmoHqubY1TBruzdheBn0",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Jazz fusion",
+        "track_count": 3,
+        "spotify_url": "https://open.spotify.com/playlist/09N1YehYYobc3AC21fUtro",
+        "playlist_id": "09N1YehYYobc3AC21fUtro",
+        "type": "Genre",
+        "subtype": "Jazz"
+      },
+      {
+        "name": "NonHoCapitoMaBelMoodFeliciotto",
+        "track_count": 93,
+        "spotify_url": "https://open.spotify.com/playlist/6HaCQi3aAo7nIKRx0hoi1R",
+        "playlist_id": "6HaCQi3aAo7nIKRx0hoi1R",
+        "type": "Mood",
+        "subtype": "Happy"
+      },
+      {
+        "name": "Fondo intrigante",
+        "track_count": 7,
+        "spotify_url": "https://open.spotify.com/playlist/5pBCHcMm691mMozdd9UPG1",
+        "playlist_id": "5pBCHcMm691mMozdd9UPG1",
+        "type": "Mood",
+        "subtype": "Intriguing"
+      },
+      {
+        "name": "Trance",
+        "track_count": 22,
+        "spotify_url": "https://open.spotify.com/playlist/5Qq6E8PDe7kgCdw2kJ4DM5",
+        "playlist_id": "5Qq6E8PDe7kgCdw2kJ4DM5",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "alternative rap",
+        "track_count": 95,
+        "spotify_url": "https://open.spotify.com/playlist/1mIgS9uGTu8VKePxlAMb1P",
+        "playlist_id": "1mIgS9uGTu8VKePxlAMb1P",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "funny soiree tuesday evening (2)",
+        "track_count": 50,
+        "spotify_url": "https://open.spotify.com/playlist/5CTwbjlzZUQZ0HAn8bgiBW",
+        "playlist_id": "5CTwbjlzZUQZ0HAn8bgiBW",
+        "type": "Mood",
+        "subtype": "Party"
+      },
+      {
+        "name": "MuoviamociUpbeat",
+        "track_count": 26,
+        "spotify_url": "https://open.spotify.com/playlist/1YnAQVWWuItXYvMFQVZmJ6",
+        "playlist_id": "1YnAQVWWuItXYvMFQVZmJ6",
+        "type": "Mood",
+        "subtype": "Upbeat"
+      },
+      {
+        "name": "Indie pop",
+        "track_count": 6,
+        "spotify_url": "https://open.spotify.com/playlist/1Zq6XeUyJfpSoEfOjJA55W",
+        "playlist_id": "1Zq6XeUyJfpSoEfOjJA55W",
+        "type": "Genre",
+        "subtype": "Pop"
+      },
+      {
+        "name": "Dreamy Shoegaze",
+        "track_count": 2,
+        "spotify_url": "https://open.spotify.com/playlist/6Jpr9qn9tioGPBwfkk6CYz",
+        "playlist_id": "6Jpr9qn9tioGPBwfkk6CYz",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "Soulful/Deep",
+        "track_count": 12,
+        "spotify_url": "https://open.spotify.com/playlist/1nMhpuftHsbywcroSdmTMW",
+        "playlist_id": "1nMhpuftHsbywcroSdmTMW",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Gypsy",
+        "track_count": 5,
+        "spotify_url": "https://open.spotify.com/playlist/4TQJhHzUriPUEVZzfWFFGh",
+        "playlist_id": "4TQJhHzUriPUEVZzfWFFGh",
+        "type": "Genre",
+        "subtype": "World"
+      },
+      {
+        "name": "New wave",
+        "track_count": 21,
+        "spotify_url": "https://open.spotify.com/playlist/4ZOByofFBE2MbOAcCRVtO3",
+        "playlist_id": "4ZOByofFBE2MbOAcCRVtO3",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "Jazz/Lounge",
+        "track_count": 15,
+        "spotify_url": "https://open.spotify.com/playlist/6ZRyjgEs7jdW1jMLljeD8H",
+        "playlist_id": "6ZRyjgEs7jdW1jMLljeD8H",
+        "type": "Genre",
+        "subtype": "Jazz"
+      },
+      {
+        "name": "Drum&Bass Pop",
+        "track_count": 15,
+        "spotify_url": "https://open.spotify.com/playlist/4z2EhGBxnq6QWLYSDxlI20",
+        "playlist_id": "4z2EhGBxnq6QWLYSDxlI20",
+        "type": "Genre",
+        "subtype": "Electronic, Pop"
+      },
+      {
+        "name": "DreamyGauzeCosnfusoEmotional",
+        "track_count": 79,
+        "spotify_url": "https://open.spotify.com/playlist/2lWPargJlFXAGM5xZXnEBX",
+        "playlist_id": "2lWPargJlFXAGM5xZXnEBX",
+        "type": "Mood",
+        "subtype": "Dreamy, Emotional"
+      },
+      {
+        "name": "Punk",
+        "track_count": 39,
+        "spotify_url": "https://open.spotify.com/playlist/1iYXcn4YPNA50MU9aNeegB",
+        "playlist_id": "1iYXcn4YPNA50MU9aNeegB",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "House",
+        "track_count": 7,
+        "spotify_url": "https://open.spotify.com/playlist/1frsWsHkC6uXOGKIVKUkJZ",
+        "playlist_id": "1frsWsHkC6uXOGKIVKUkJZ",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Dub and Root",
+        "track_count": 51,
+        "spotify_url": "https://open.spotify.com/playlist/3ZL5nua2zRsQAz6m4dpfCG",
+        "playlist_id": "3ZL5nua2zRsQAz6m4dpfCG",
+        "type": "Genre",
+        "subtype": "Reggae"
+      },
+      {
+        "name": "Heavy Bass, SLow",
+        "track_count": 2,
+        "spotify_url": "https://open.spotify.com/playlist/71dU4BzK5NA1XHYsrX6bx6",
+        "playlist_id": "71dU4BzK5NA1XHYsrX6bx6",
+        "type": "Mood",
+        "subtype": "Chill"
+      },
+      {
+        "name": "Bounce Techno",
+        "track_count": 66,
+        "spotify_url": "https://open.spotify.com/playlist/5CnSnvpopoKFvu5zEaUpkH",
+        "playlist_id": "5CnSnvpopoKFvu5zEaUpkH",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "ViaggioInBiciEmozionante",
+        "track_count": 109,
+        "spotify_url": "https://open.spotify.com/playlist/21lT9agxWFkFlLcsxmSDJL",
+        "playlist_id": "21lT9agxWFkFlLcsxmSDJL",
+        "type": "Mood",
+        "subtype": "Emotional, Roadtrip"
+      },
+      {
+        "name": "Smooth",
+        "track_count": 102,
+        "spotify_url": "https://open.spotify.com/playlist/3HQd7SnhIVTPcBexKrycfe",
+        "playlist_id": "3HQd7SnhIVTPcBexKrycfe",
+        "type": "Mood",
+        "subtype": "Chill"
+      },
+      {
+        "name": "Epic/Power/Folk Metal",
+        "track_count": 7,
+        "spotify_url": "https://open.spotify.com/playlist/4fb6ZUQ5U8cwo1y5UgsJpi",
+        "playlist_id": "4fb6ZUQ5U8cwo1y5UgsJpi",
+        "type": "Genre",
+        "subtype": "Metal"
+      },
+      {
+        "name": "CoseIntrippantiMaNonTroppoAmbient",
+        "track_count": 25,
+        "spotify_url": "https://open.spotify.com/playlist/6PSIvfdbfBSrnpgcn9EG8e",
+        "playlist_id": "6PSIvfdbfBSrnpgcn9EG8e",
+        "type": "Mood",
+        "subtype": "Trippy, Ambient"
+      },
+      {
+        "name": "penta_MovimentareLaSitua_BCK",
+        "track_count": 76,
+        "spotify_url": "https://open.spotify.com/playlist/5xG53iWWmjxq9TVL7xh3gR",
+        "playlist_id": "5xG53iWWmjxq9TVL7xh3gR",
+        "type": "Mood",
+        "subtype": "Energetic"
+      },
+      {
+        "name": "Japan jaz",
+        "track_count": 4,
+        "spotify_url": "https://open.spotify.com/playlist/4lFVFgKx9NgCD83BwT35E1",
+        "playlist_id": "4lFVFgKx9NgCD83BwT35E1",
+        "type": "Genre",
+        "subtype": "Jazz"
+      },
+      {
+        "name": "tech-house",
+        "track_count": 9,
+        "spotify_url": "https://open.spotify.com/playlist/37C3JgX19ANNCTEmq4ym9A",
+        "playlist_id": "37C3JgX19ANNCTEmq4ym9A",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Minimal / Deep",
+        "track_count": 11,
+        "spotify_url": "https://open.spotify.com/playlist/46vbSHdCh4r3eS0nm47xk2",
+        "playlist_id": "46vbSHdCh4r3eS0nm47xk2",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Indie Folk",
+        "track_count": 89,
+        "spotify_url": "https://open.spotify.com/playlist/33FN8invgAGnBON9jsq3OD",
+        "playlist_id": "33FN8invgAGnBON9jsq3OD",
+        "type": "Genre",
+        "subtype": "Folk"
+      },
+      {
+        "name": "indie/rock italiano",
+        "track_count": 196,
+        "spotify_url": "https://open.spotify.com/playlist/5tONHJkPcDJt38gKZi1KP9",
+        "playlist_id": "5tONHJkPcDJt38gKZi1KP9",
+        "type": "Genre",
+        "subtype": "Rock, Indie"
+      },
+      {
+        "name": "SensazioneDiPace",
+        "track_count": 288,
+        "spotify_url": "https://open.spotify.com/playlist/7gPCvDeLxKJmEGuH2yJO0h",
+        "playlist_id": "7gPCvDeLxKJmEGuH2yJO0h",
+        "type": "Mood",
+        "subtype": "Peaceful"
+      },
+      {
+        "name": "rap ita",
+        "track_count": 76,
+        "spotify_url": "https://open.spotify.com/playlist/4AgROa5NzVkURPQl1uSliD",
+        "playlist_id": "4AgROa5NzVkURPQl1uSliD",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "festa_laurea_Chill",
+        "track_count": 71,
+        "spotify_url": "https://open.spotify.com/playlist/3flRG1V7b5CD6b3D82wse4",
+        "playlist_id": "3flRG1V7b5CD6b3D82wse4",
+        "type": "Mood",
+        "subtype": "Party, Chill"
+      },
+      {
+        "name": "Classic Rock",
+        "track_count": 110,
+        "spotify_url": "https://open.spotify.com/playlist/1HI8hZSXBz9hVT3smEGQ5j",
+        "playlist_id": "1HI8hZSXBz9hVT3smEGQ5j",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "Prog non 70",
+        "track_count": 15,
+        "spotify_url": "https://open.spotify.com/playlist/3wDTANCEFvHTp0hwFLDMMH",
+        "playlist_id": "3wDTANCEFvHTp0hwFLDMMH",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "Pensieroso",
+        "track_count": 16,
+        "spotify_url": "https://open.spotify.com/playlist/1oDZMUgOES9wJAyd7DUB6r",
+        "playlist_id": "1oDZMUgOES9wJAyd7DUB6r",
+        "type": "Mood",
+        "subtype": "Thoughtful"
+      },
+      {
+        "name": "Blues",
+        "track_count": 5,
+        "spotify_url": "https://open.spotify.com/playlist/1oO2zmfv5XCvkgvtSo6LuS",
+        "playlist_id": "1oO2zmfv5XCvkgvtSo6LuS",
+        "type": "Genre",
+        "subtype": "Blues"
+      },
+      {
+        "name": "Alternative Jazz",
+        "track_count": 27,
+        "spotify_url": "https://open.spotify.com/playlist/09d2EHHNUWQAgBPs6OQ6Ll",
+        "playlist_id": "09d2EHHNUWQAgBPs6OQ6Ll",
+        "type": "Genre",
+        "subtype": "Jazz"
+      },
+      {
+        "name": "Bedroom Indie Pop",
+        "track_count": 4,
+        "spotify_url": "https://open.spotify.com/playlist/3YwdLG5uK57EoS2obFJEac",
+        "playlist_id": "3YwdLG5uK57EoS2obFJEac",
+        "type": "Genre",
+        "subtype": "Pop"
+      },
+      {
+        "name": "Orchestral Revisited",
+        "track_count": 41,
+        "spotify_url": "https://open.spotify.com/playlist/0RgLB12BQbzSDJiqsivRKB",
+        "playlist_id": "0RgLB12BQbzSDJiqsivRKB",
+        "type": "Genre",
+        "subtype": "Orchestral"
+      },
+      {
+        "name": "Hip",
+        "track_count": 5,
+        "spotify_url": "https://open.spotify.com/playlist/5yCrD0FYnudy213cRKCStM",
+        "playlist_id": "5yCrD0FYnudy213cRKCStM",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "SmoothSensualChillRelax",
+        "track_count": 176,
+        "spotify_url": "https://open.spotify.com/playlist/2G6HEH6xyGkVy3pnt3hSpb",
+        "playlist_id": "2G6HEH6xyGkVy3pnt3hSpb",
+        "type": "Mood",
+        "subtype": "Chill, Sensual, Relax"
+      },
+      {
+        "name": "Ballate Medievali",
+        "track_count": 25,
+        "spotify_url": "https://open.spotify.com/playlist/3sHeiASbatVGO8hsfKVaVw",
+        "playlist_id": "3sHeiASbatVGO8hsfKVaVw",
+        "type": "Genre",
+        "subtype": "Folk"
+      },
+      {
+        "name": "EnergiaGasoVogliaDiMovimentareSitue",
+        "track_count": 42,
+        "spotify_url": "https://open.spotify.com/playlist/4Z9D7zuRW83g7sGFBHA5pF",
+        "playlist_id": "4Z9D7zuRW83g7sGFBHA5pF",
+        "type": "Mood",
+        "subtype": "Energetic"
+      },
+      {
+        "name": "Pianoforte",
+        "track_count": 52,
+        "spotify_url": "https://open.spotify.com/playlist/2PsI4sRHUTcHdcXZt7J4mi",
+        "playlist_id": "2PsI4sRHUTcHdcXZt7J4mi",
+        "type": "Genre",
+        "subtype": "Classical"
+      },
+      {
+        "name": "Neo-Progressive Rock",
+        "track_count": 97,
+        "spotify_url": "https://open.spotify.com/playlist/7rJpDRAvEerDeqbIOIcKwk",
+        "playlist_id": "7rJpDRAvEerDeqbIOIcKwk",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "MalionconiaButChill",
+        "track_count": 179,
+        "spotify_url": "https://open.spotify.com/playlist/3RTNLCaMNM5Z4pucBrWcLA",
+        "playlist_id": "3RTNLCaMNM5Z4pucBrWcLA",
+        "type": "Mood",
+        "subtype": "Melancholy, Chill"
+      },
+      {
+        "name": "Ambient-Slow-Electronic",
+        "track_count": 4,
+        "spotify_url": "https://open.spotify.com/playlist/2JUQZBEXaopETLsZqoNk9W",
+        "playlist_id": "2JUQZBEXaopETLsZqoNk9W",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Punkettino?",
+        "track_count": 2,
+        "spotify_url": "https://open.spotify.com/playlist/2qrquWMa7QEiH3IBngKttI",
+        "playlist_id": "2qrquWMa7QEiH3IBngKttI",
+        "type": "Genre",
+        "subtype": "Punk"
+      },
+      {
+        "name": "Quel Rock",
+        "track_count": 1,
+        "spotify_url": "https://open.spotify.com/playlist/0juXBgKuCuIg4BjrmJbsXJ",
+        "playlist_id": "0juXBgKuCuIg4BjrmJbsXJ",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "Dub -> soundcloud",
+        "track_count": 93,
+        "spotify_url": "https://open.spotify.com/playlist/3KWwaYSm99ZRCMWqhUx5ZL",
+        "playlist_id": "3KWwaYSm99ZRCMWqhUx5ZL",
+        "type": "Genre",
+        "subtype": "Reggae"
+      },
+      {
+        "name": "Alt rock",
+        "track_count": 382,
+        "spotify_url": "https://open.spotify.com/playlist/3UCVmRb9ioTI11XJt7WTdX",
+        "playlist_id": "3UCVmRb9ioTI11XJt7WTdX",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "Italiane / old",
+        "track_count": 22,
+        "spotify_url": "https://open.spotify.com/playlist/7Jbtx3b9k0zGcHez1rzIFB",
+        "playlist_id": "7Jbtx3b9k0zGcHez1rzIFB",
+        "type": "Genre",
+        "subtype": "Pop"
+      },
+      {
+        "name": "Grime",
+        "track_count": 1,
+        "spotify_url": "https://open.spotify.com/playlist/0qCF7ZnNauWuz45fgaMc96",
+        "playlist_id": "0qCF7ZnNauWuz45fgaMc96",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "Pop-Rock",
+        "track_count": 30,
+        "spotify_url": "https://open.spotify.com/playlist/7z6P0m1VhIz5B78f4VVJN0",
+        "playlist_id": "7z6P0m1VhIz5B78f4VVJN0",
+        "type": "Genre",
+        "subtype": "Pop, Rock"
+      },
+      {
+        "name": "DreamPoPDance",
+        "track_count": 30,
+        "spotify_url": "https://open.spotify.com/playlist/3Ppt1yIPcZBZLOIXLYcL3M",
+        "playlist_id": "3Ppt1yIPcZBZLOIXLYcL3M",
+        "type": "Genre",
+        "subtype": "Pop, Electronic"
+      },
+      {
+        "name": "FunkyChillAllaKing",
+        "track_count": 15,
+        "spotify_url": "https://open.spotify.com/playlist/3vh88bTFhpVKytI4Tc1Smt",
+        "playlist_id": "3vh88bTFhpVKytI4Tc1Smt",
+        "type": "Mood",
+        "subtype": "Funk, Chill"
+      },
+      {
+        "name": "Psychedelic Pop Lounge",
+        "track_count": 0,
+        "spotify_url": "https://open.spotify.com/playlist/57Leup3JL10Yf833cFm6T4",
+        "playlist_id": "57Leup3JL10Yf833cFm6T4",
+        "type": "Genre",
+        "subtype": "Psychedelic, Pop"
+      },
+      {
+        "name": "Psychedelic Blues & Garage Rock",
+        "track_count": 1,
+        "spotify_url": "https://open.spotify.com/playlist/6T4kno1fOWNIOvaxRP1V0P",
+        "playlist_id": "6T4kno1fOWNIOvaxRP1V0P",
+        "type": "Genre",
+        "subtype": "Psychedelic, Blues, Rock"
+      },
+      {
+        "name": "rap_festa",
+        "track_count": 39,
+        "spotify_url": "https://open.spotify.com/playlist/4XirJTaiuq5MxMriffAyS2",
+        "playlist_id": "4XirJTaiuq5MxMriffAyS2",
+        "type": "Mood",
+        "subtype": "Party"
+      },
+      {
+        "name": "Breakcore",
+        "track_count": 4,
+        "spotify_url": "https://open.spotify.com/playlist/4SJfMLURFWmOcN6LCKEg1c",
+        "playlist_id": "4SJfMLURFWmOcN6LCKEg1c",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "world rap",
+        "track_count": 19,
+        "spotify_url": "https://open.spotify.com/playlist/4bPi4EptvrwXZWowjYpTlb",
+        "playlist_id": "4bPi4EptvrwXZWowjYpTlb",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "MuoviamociConMoltoGaso",
+        "track_count": 16,
+        "spotify_url": "https://open.spotify.com/playlist/6lAgBtl0eyxQakR9GWLiFm",
+        "playlist_id": "6lAgBtl0eyxQakR9GWLiFm",
+        "type": "Mood",
+        "subtype": "Energetic"
+      },
+      {
+        "name": "penta_MovimentareSitua",
+        "track_count": 72,
+        "spotify_url": "https://open.spotify.com/playlist/4JHqdG3brUECczfpoUCLu5",
+        "playlist_id": "4JHqdG3brUECczfpoUCLu5",
+        "type": "Mood",
+        "subtype": "Energetic"
+      },
+      {
+        "name": "Darkwave/Trip-Hop",
+        "track_count": 0,
+        "spotify_url": "https://open.spotify.com/playlist/5NST8DhmTgz2EbbVyOtSGI",
+        "playlist_id": "5NST8DhmTgz2EbbVyOtSGI",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Electro Trip",
+        "track_count": 65,
+        "spotify_url": "https://open.spotify.com/playlist/5OzqNvUv6CeadLKajWKck0",
+        "playlist_id": "5OzqNvUv6CeadLKajWKck0",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "SonoFeliceMaPossoEsserloDiPiu",
+        "track_count": 186,
+        "spotify_url": "https://open.spotify.com/playlist/1K2xLkP5YPQGNh7LXFUMu3",
+        "playlist_id": "1K2xLkP5YPQGNh7LXFUMu3",
+        "type": "Mood",
+        "subtype": "Happy"
+      },
+      {
+        "name": "penta_Cumbia",
+        "track_count": 24,
+        "spotify_url": "https://open.spotify.com/playlist/7K9pXcFkiV3oh2hpbngcqC",
+        "playlist_id": "7K9pXcFkiV3oh2hpbngcqC",
+        "type": "Genre",
+        "subtype": "Latin"
+      },
+      {
+        "name": "Synth Pop",
+        "track_count": 77,
+        "spotify_url": "https://open.spotify.com/playlist/1MO5tZc3WwNT9bMJNioUkv",
+        "playlist_id": "1MO5tZc3WwNT9bMJNioUkv",
+        "type": "Genre",
+        "subtype": "Pop"
+      },
+      {
+        "name": "GroovyFunkyVibes",
+        "track_count": 32,
+        "spotify_url": "https://open.spotify.com/playlist/1JUa75qqCeSW1e15oYpz7J",
+        "playlist_id": "1JUa75qqCeSW1e15oYpz7J",
+        "type": "Mood",
+        "subtype": "Groovy, Funky"
+      },
+      {
+        "name": "MiDistendo",
+        "track_count": 87,
+        "spotify_url": "https://open.spotify.com/playlist/5LLVJx988XZ0AHegm8zT7b",
+        "playlist_id": "5LLVJx988XZ0AHegm8zT7b",
+        "type": "Mood",
+        "subtype": "Relax"
+      },
+      {
+        "name": "40s 50s and 60s",
+        "track_count": 25,
+        "spotify_url": "https://open.spotify.com/playlist/4Oik63ZkIMidrj089jjBUB",
+        "playlist_id": "4Oik63ZkIMidrj089jjBUB",
+        "type": "Genre",
+        "subtype": "Oldies"
+      },
+      {
+        "name": "penta_BalliamoMaNonTechno_BCK",
+        "track_count": 64,
+        "spotify_url": "https://open.spotify.com/playlist/5TXyJ41B0yIgDMcCiikTjl",
+        "playlist_id": "5TXyJ41B0yIgDMcCiikTjl",
+        "type": "Mood",
+        "subtype": "Dance"
+      },
+      {
+        "name": "Indie Rock /UK Rock",
+        "track_count": 57,
+        "spotify_url": "https://open.spotify.com/playlist/5m8r5eps7Asd1Gz6WIARVM",
+        "playlist_id": "5m8r5eps7Asd1Gz6WIARVM",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "Afrika",
+        "track_count": 13,
+        "spotify_url": "https://open.spotify.com/playlist/3n2HDdJDGWxfImPXOl7Jfb",
+        "playlist_id": "3n2HDdJDGWxfImPXOl7Jfb",
+        "type": "Genre",
+        "subtype": "World"
+      },
+      {
+        "name": "Metal",
+        "track_count": 52,
+        "spotify_url": "https://open.spotify.com/playlist/6p0tR5YEgtpoRAud6ewIvV",
+        "playlist_id": "6p0tR5YEgtpoRAud6ewIvV",
+        "type": "Genre",
+        "subtype": "Metal"
+      },
+      {
+        "name": "Electro/Alternative",
+        "track_count": 100,
+        "spotify_url": "https://open.spotify.com/playlist/6oSErkOiml9U7mOl14Wj5y",
+        "playlist_id": "6oSErkOiml9U7mOl14Wj5y",
+        "type": "Genre",
+        "subtype": "Electronic, Alternative"
+      },
+      {
+        "name": "penta_BalliamoMaNonTechno",
+        "track_count": 44,
+        "spotify_url": "https://open.spotify.com/playlist/3wliswPkqrpPcBfNK4Y0XS",
+        "playlist_id": "3wliswPkqrpPcBfNK4Y0XS",
+        "type": "Mood",
+        "subtype": "Dance"
+      },
+      {
+        "name": "Musica Classica",
+        "track_count": 5,
+        "spotify_url": "https://open.spotify.com/playlist/4pJ6ZvwSeXAnFhrLnsSD9v",
+        "playlist_id": "4pJ6ZvwSeXAnFhrLnsSD9v",
+        "type": "Genre",
+        "subtype": "Classical"
+      },
+      {
+        "name": "Harder Tecnho",
+        "track_count": 4,
+        "spotify_url": "https://open.spotify.com/playlist/1FFx326OrF3ijzXNJ254bT",
+        "playlist_id": "1FFx326OrF3ijzXNJ254bT",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Fusion",
+        "track_count": 6,
+        "spotify_url": "https://open.spotify.com/playlist/1R8eXqBndpMLMxrVMBNEBS",
+        "playlist_id": "1R8eXqBndpMLMxrVMBNEBS",
+        "type": "Genre",
+        "subtype": "Jazz"
+      },
+      {
+        "name": "Nu Metal",
+        "track_count": 11,
+        "spotify_url": "https://open.spotify.com/playlist/7hBT1NqWcpGlyRpDWYVipw",
+        "playlist_id": "7hBT1NqWcpGlyRpDWYVipw",
+        "type": "Genre",
+        "subtype": "Metal"
+      },
+      {
+        "name": "Old but Gold",
+        "track_count": 6,
+        "spotify_url": "https://open.spotify.com/playlist/5u25q31uB8APlVhrfRZeJ8",
+        "playlist_id": "5u25q31uB8APlVhrfRZeJ8",
+        "type": "Mood",
+        "subtype": "Nostalgic"
+      },
+      {
+        "name": "Smooth/Sensual Rock",
+        "track_count": 37,
+        "spotify_url": "https://open.spotify.com/playlist/1CVz1xoGL3no1CXO2Tnzpu",
+        "playlist_id": "1CVz1xoGL3no1CXO2Tnzpu",
+        "type": "Mood",
+        "subtype": "Chill, Sensual"
+      },
+      {
+        "name": "Post-Rock & Instrumental Atmospheres",
+        "track_count": 0,
+        "spotify_url": "https://open.spotify.com/playlist/0Nk3dmd1zMGgZuDcxwcrKI",
+        "playlist_id": "0Nk3dmd1zMGgZuDcxwcrKI",
+        "type": "Genre",
+        "subtype": "Post-Rock, Instrumental"
+      },
+      {
+        "name": "Losing Focus",
+        "track_count": 1,
+        "spotify_url": "https://open.spotify.com/playlist/0n9x6T56l68xadw4mLCh83",
+        "playlist_id": "0n9x6T56l68xadw4mLCh83",
+        "type": "Mood",
+        "subtype": "Chill"
+      },
+      {
+        "name": "Post Punk",
+        "track_count": 69,
+        "spotify_url": "https://open.spotify.com/playlist/0AEC5XJuYmGHZZhIEB0TG8",
+        "playlist_id": "0AEC5XJuYmGHZZhIEB0TG8",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "Stoner rock",
+        "track_count": 42,
+        "spotify_url": "https://open.spotify.com/playlist/5dHD9yTefO0VzZsSi8JO6m",
+        "playlist_id": "5dHD9yTefO0VzZsSi8JO6m",
+        "type": "Genre",
+        "subtype": "Rock"
+      },
+      {
+        "name": "SonoTristeMaPossoEsserloDiPiu",
+        "track_count": 106,
+        "spotify_url": "https://open.spotify.com/playlist/2CZHjxS8fbOz8FQT8X937Y",
+        "playlist_id": "2CZHjxS8fbOz8FQT8X937Y",
+        "type": "Mood",
+        "subtype": "Sad"
+      },
+      {
+        "name": "Tout envoyer en l'air",
+        "track_count": 1,
+        "spotify_url": "https://open.spotify.com/playlist/2vECV1ggjLVXyo9UQbkslf",
+        "playlist_id": "2vECV1ggjLVXyo9UQbkslf",
+        "type": "Mood",
+        "subtype": "Energetic"
+      },
+      {
+        "name": "INDUSTRIAL",
+        "track_count": 78,
+        "spotify_url": "https://open.spotify.com/playlist/2uZ8wI7f3yV9fUBh27bMPG",
+        "playlist_id": "2uZ8wI7f3yV9fUBh27bMPG",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Lo-Fi",
+        "track_count": 38,
+        "spotify_url": "https://open.spotify.com/playlist/4H1E41D01mmYF5W7Ez0nGY",
+        "playlist_id": "4H1E41D01mmYF5W7Ez0nGY",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "english rap",
+        "track_count": 51,
+        "spotify_url": "https://open.spotify.com/playlist/7BUdVJrDKXSbJWfypX7ndT",
+        "playlist_id": "7BUdVJrDKXSbJWfypX7ndT",
+        "type": "Genre",
+        "subtype": "Hip-Hop"
+      },
+      {
+        "name": "VoglioAgitarmi",
+        "track_count": 45,
+        "spotify_url": "https://open.spotify.com/playlist/4QwMyY73LMC3ZT5JnFd6d5",
+        "playlist_id": "4QwMyY73LMC3ZT5JnFd6d5",
+        "type": "Mood",
+        "subtype": "Energetic"
+      },
+      {
+        "name": "Ambient/Downtempo",
+        "track_count": 32,
+        "spotify_url": "https://open.spotify.com/playlist/3LGWuMR0mLrElTJePHlJtw",
+        "playlist_id": "3LGWuMR0mLrElTJePHlJtw",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "Jangle Pop",
+        "track_count": 2,
+        "spotify_url": "https://open.spotify.com/playlist/7G39kbzncUjTQQGueS0PYA",
+        "playlist_id": "7G39kbzncUjTQQGueS0PYA",
+        "type": "Genre",
+        "subtype": "Pop"
+      },
+      {
+        "name": "ITALODISCO",
+        "track_count": 20,
+        "spotify_url": "https://open.spotify.com/playlist/3zg5QxJY2AahCCdP1HXhxo",
+        "playlist_id": "3zg5QxJY2AahCCdP1HXhxo",
+        "type": "Genre",
+        "subtype": "Electronic"
+      },
+      {
+        "name": "pop forse",
+        "track_count": 66,
+        "spotify_url": "https://open.spotify.com/playlist/2qRoJGQd4AxvVD71y3aYRy",
+        "playlist_id": "2qRoJGQd4AxvVD71y3aYRy",
+        "type": "Genre",
+        "subtype": "Pop"
+      },
+      {
+        "name": "Taranta",
+        "track_count": 1,
+        "spotify_url": "https://open.spotify.com/playlist/156ZDEijarCSEVXD1cazQ5",
+        "playlist_id": "156ZDEijarCSEVXD1cazQ5",
+        "type": "Genre",
+        "subtype": "Folk"
+      },
+      {
+        "name": "Trip Hop / Nu Jazz",
+        "track_count": 101,
+        "spotify_url": "https://open.spotify.com/playlist/1JLvYsW9jjZ1T7spfUNkpx",
+        "playlist_id": "1JLvYsW9jjZ1T7spfUNkpx",
+        "type": "Genre",
+        "subtype": "Electronic, Jazz"
+      },
+      {
+        "name": "SonoArrabbiatoVoglioSfogarmiPlease",
+        "track_count": 45,
+        "spotify_url": "https://open.spotify.com/playlist/4PMridxgx7YVNTGOZ8Lrzw",
+        "playlist_id": "4PMridxgx7YVNTGOZ8Lrzw",
+        "type": "Mood",
+        "subtype": "Angry"
+      }
+    ],
+    "changed_playlists": [],
+    "unchanged_playlists": []
+  },
+  "statistics": {
+    "total_api_playlists": 0,
+    "total_markdown_playlists": 157,
+    "new_playlists": 0,
+    "removed_playlists": 157,
+    "changed_playlists": 0,
+    "unchanged_playlists": 0,
+    "removed_percentage": 100.0,
+    "changed_percentage": 0.0,
+    "unchanged_percentage": 0.0,
+    "total_api_tracks": 0,
+    "total_markdown_tracks": 7436,
+    "track_difference": -7436
+  },
+  "suggestions": [
+    "\nReview 157 removed playlists:",
+    "  - IDM (was 14 tracks)",
+    "  - Funk (was 1 tracks)",
+    "  - Disco/Dance (was 14 tracks)",
+    "  - Punk-Pop Rock (was 90 tracks)",
+    "  - Psychedelic Funk, Soul & Blues (was 80 tracks)",
+    "  - Ipnotizziamoci (was 83 tracks)",
+    "  - Hyper (was 86 tracks)",
+    "  - HardGroove (was 13 tracks)",
+    "  - Psychedelic Rock & Stoner Grooves (was 2 tracks)",
+    "  - Old Rave (was 15 tracks)",
+    "  ... and 147 more",
+    "\n⚠️  High number of removed playlists detected. Consider if these playlists were deleted or renamed."
+  ]
+}
